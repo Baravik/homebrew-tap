@@ -1,6 +1,6 @@
 cask "clipboard-panel-os" do
-  version "1.0.5^{}"
-  sha256 "792bfe74401965e0447cda03026e2321d6ebfeccf9183c2f5593d51e9fd503a2"
+  version "1.0.6^{}"
+  sha256 "a8a84237e5e9accc277ab86ec64cb7f6412a655a2ad0937ab4438aa12ee8d05a"
 
   url "https://github.com/Baravik/ClipboardPanelMac/releases/download/v#{version}/Clipboard-Panel-OS.zip"
   name "Clipboard Panel OS"
